@@ -1,0 +1,11 @@
+.brand-size{
+    max-width: 64px;
+}
+
+pre {
+      background: #272822;
+      color: #f8f8f2;
+      padding: 10px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }

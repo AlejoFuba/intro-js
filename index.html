@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introducción a JavaScript</title>
+    <!-- Bootstrap  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- mi css -->
+    <link rel="stylesheet" href="./css/estilos.css">
+    <!-- favicon -->
+    <link rel="shortcut icon" href="./src/JavaScript-logo.png" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <a class="navbar-brand" href="#"> <img class="brand-size" src="./src/JavaScript-logo.png"
+                        alt="ir al home"> </a>
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#javascript">Javascript</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#variables">Variables</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#datos">Datos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#operadores">Operadores</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <h1>Introducción a JavaScript</h1>
+        <br>
+        <section class="row">
+            <article class="col-12 col-md-7" id="javaScript">
+                <h2>¿Qué es JavaScript?</h2>
+                <p>
+                    <strong>JavaScript</strong> es un lenguaje de programación que permite agregar interactividad,
+                    dinamismo y
+                    funcionalidad a las páginas web.
+                    Se ejecuta directamente en el navegador y puede modificar el contenido de la página, reaccionar a
+                    acciones del
+                    usuario o realizar cálculos en tiempo real.
+                </p>
+            </article>
+            <hr>
+            <article class="col-12 col-md-7" id="variables">
+                <h2>Variables en Javascript</h2>
+                <p>Una <strong>variable</strong> es un espacio en memoria donde se guarda un valor que puede cambiar
+                    durante la
+                    ejecución del programa.
+                    En JavaScript se declaran con <code>let</code> o <code>const</code> (anteriormente se usaba
+                    <code>var</code>).</p>
+                <p><code>let</code> la utilizamos para variables de datos que pueden ser cambiados con el tiempo</p>
+                <p><code>const</code> la utilizamos para variables de datos constantes o fijasen las que su valor siempre va a ser el mismo</p>
+            </article>
+            <aside class="col-12 col-md-5">
+                <pre>// Ejemplo de variables
+let nombre = "Ana";
+let edad = 25;
+const pais = "Colombia";
+const pi = 3.14;
+</pre>
+            </aside>
+            <hr>
+            <article class="col-12 col-md-7" id="datos">
+                <h2>Tipos de datos en Javascript</h2>
+                <p>JavaScript maneja distintos tipos de datos básicos:</p>
+                <ul>
+                    <li><strong>String:</strong> texto (entre comillas) → "Hola"</li>
+                    <li><strong>Number:</strong> números → 10, 3.14</li>
+                    <li><strong>Boolean:</strong> verdadero o falso → true / false</li>
+                    <li><strong>Array:</strong> lista de valores → [1, 2, 3]</li>
+                    <li><strong>Object:</strong> conjunto clave-valor → {nombre: "Ana", edad: 25}</li>
+                    <li><strong>function:</strong> Funciones → function nombreFuncion() {}</li>
+                </ul>
+            </article>
+            <aside class="col-12 col-md-5">
+                <pre>// Tipos de datos
+let texto = "Hola mundo";
+let numero = 42;
+let booleano = true;
+let array = [1, 2, 3];
+let objeto = {nombre: "Ana", edad: 25};</pre>
+            </aside>
+            <article class="col-12 col-md-7">
+                <h3>¿Cómo concatenar datos?</h3>
+                <p>
+                    La <strong>concatenación</strong> consiste en unir cadenas de texto o variables.
+                    Se puede hacer con el operador <code>+</code> o con plantillas de texto usando comillas invertidas
+                    (<code>`</code>) y la sintaxis <code>${variable}</code>.
+                </p>
+            </article>
+            <aside class="col-12 col-md-5">
+                <pre>
+let nombre = "Carlos";
+let saludo1 = "Hola " + nombre + "!";
+let saludo2 = `Hola ${nombre}, ¿cómo estás?`;
+
+console.log(typeof nombreVariable) // muestra el tipo de dato
+console.log(nombreVariable.length) // Me brinda la longitud de la variable
+console.log(nombreVariable.toLowerCase()) // Me transforma el contenido en minúsculas
+console.log(nombreVariable.toUpperCase()) // Me transforma el contenido en mayúsculas
+              </pre>
+            </aside>
+            <hr>
+            <article class="col-12 col-md-7" id="operadores">
+                <h2>Operadores</h2>
+                <br>
+                <h3>Operadores matemáticos</h3>
+                <p>
+                    Los <strong>operadores matemáticos</strong> permiten realizar operaciones numéricas:
+                </p>
+                <ul>
+                    <li><code>+</code> → suma</li>
+                    <li><code>-</code> → resta</li>
+                    <li><code>*</code> → multiplicación</li>
+                    <li><code>/</code> → división</li>
+                    <li><code>%</code> → módulo (residuo)</li>
+                    <li><code>**</code> → exponenciación</li>
+                </ul>
+            </article>
+            <aside class="col-12 col-md-5">
+                <pre>
+const resultado = 0.1 + 0.2
+console.log(resultado.toFixed(1)) // Corrije las operaciones con decimales
+              </pre>
+            </aside>
+            <article class="col-12 col-md-7">
+                <h3>Operadores comparativos</h3>
+                <p>
+                    Los <strong>operadores comparativos</strong> se usan para comparar valores y devuelven un valor
+                    booleano
+                    (<code>true</code> o <code>false</code>):
+                </p>
+                <ul>
+                    <li><code>==</code> → igual en valor</li>
+                    <li><code>===</code> → igual en valor y tipo</li>
+                    <li><code>!=</code> → diferente en valor</li>
+                    <li><code>!==</code> → diferente en valor o tipo</li>
+                    <li><code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&gt;=</code> → comparaciones
+                        numéricas</li>
+                </ul>
+            </article>
+            <article class="col-12 col-md-7">
+                <h3>Operadores lógicos</h3>
+                <p>
+                    Los <strong>operadores lógicos</strong> se usan para combinar condiciones:
+                </p>
+                <ul>
+                    <li><code>&&</code> → AND (ambas condiciones verdaderas)</li>
+                    <li><code>||</code> → OR (al menos una condición verdadera)</li>
+                    <li><code>!</code> → NOT (niega la condición)</li>
+                </ul>
+            </article>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-center text-white p-3">
+        <p>Introducción a Javascript - Imagen digital V</p>
+    </footer>
+
+    <!-- js de bootstrap  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <!-- mi propio js -->
+    <!-- Aqui agregamos nuestro JS -->
+
+</body>
+
+</html>
